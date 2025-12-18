@@ -8,6 +8,7 @@ export interface RecordingEntry {
   targetLanguage: string
   audioUrl?: string
   tags?: string[]
+  sessionId?: string // Added sessionId field to link recordings to sessions
 }
 
 const STORAGE_KEY = "djinanzo-vox-recordings"

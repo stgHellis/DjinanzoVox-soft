@@ -1,7 +1,6 @@
 "use client"
 
 import { useState, useMemo } from "react"
-import { Navigation } from "@/components/navigation"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
@@ -47,8 +46,7 @@ export default function HistoryPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navigation />
-      <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-6">
           <h1 className="text-balance text-3xl font-bold tracking-tight">Recording History</h1>
           <p className="mt-2 text-muted-foreground">View and manage your past recordings and transcriptions</p>
@@ -142,7 +140,7 @@ export default function HistoryPage() {
             </AlertDialogFooter>
           </AlertDialogContent>
         </AlertDialog>
-      </main>
+      </div>
     </div>
   )
 }
